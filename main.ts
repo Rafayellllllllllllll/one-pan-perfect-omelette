@@ -1,0 +1,6 @@
+// Writes a complete one-pan omelette recipe to /output/entry.txt.
+import { mkdirSync, writeFileSync } from 'node:fs';
+
+const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
+mkdirSync(outDir, { recursive: true });
+writeFileSync(`${outDir}/entry.txt`, "French omelette, 8-inch nonstick pan.\n2 large eggs, 1 tbsp cold water, 1/8 tsp fine salt, 1 tbsp unsalted butter, 2 tbsp beaten goat cheese, 1 tsp chopped chives, black pepper.\nWarm the pan medium-low 45s. Beat eggs, water and salt 20s until just even, no foam. Add butter; when it foams but is not brown, pour in eggs. Stir 20-30s, scraping, until small curds form and the top is still wet. Stop, tilt, let edges set 15s. Scatter cheese and chives on the far half, add pepper, fold over and slide onto a plate, seam down. Heat 60-75s; the center should wobble.\nVariations: 1) Whisk 2 tbsp warm dashi and 1 tsp white miso into the eggs instead of cheese; finish with scallion. 2) Brown 3 tbsp diced zucchini in the butter first, then cook the eggs; add lemon zest with the chives.\nTips: 1) If the pan sizzles hard, take it off the heat; rubber comes from high heat. 2) Stop while the center looks underdone; carryover heat finishes it. 3) Use cold water, not milk, so steam keeps the curds loose.");
